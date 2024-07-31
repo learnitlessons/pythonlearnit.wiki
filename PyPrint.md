@@ -144,4 +144,3 @@ Hello-World!
 3. Print the numbers 1 to 5 on the same line, separated by dashes.
 4. Use the `sep` and `end` parameters to create a custom output format.
 
-Remember, practice makes perfect! Experiment with different print statements to become more comfortable with this essential Python function.
